@@ -1,0 +1,1410 @@
+{
+  "meta": {
+    "title": "DeliGo Fleet",
+    "description": "Painel do gestor de frota da DeliGo Ride — protótipo"
+  },
+  "common": {
+    "actions": "Ações",
+    "add": "Adicionar",
+    "all": "Todos",
+    "apply": "Aplicar",
+    "back": "Voltar",
+    "cancel": "Cancelar",
+    "clearFilters": "Limpar filtros",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "create": "Criar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "export": "Exportar",
+    "filters": "Filtros",
+    "loading": "A carregar…",
+    "no": "Não",
+    "noResults": "Sem resultados.",
+    "notAvailable": "—",
+    "reset": "Repor",
+    "retry": "Tentar novamente",
+    "save": "Guardar",
+    "search": "Pesquisar",
+    "status": "Estado",
+    "view": "Ver",
+    "yes": "Sim"
+  },
+  "nav": {
+    "groups": {
+      "overview": "Visão geral",
+      "drivers": "Motoristas",
+      "vehicles": "Veículos",
+      "rides": "Viagens",
+      "money": "Finanças",
+      "performance": "Desempenho",
+      "safety": "Segurança",
+      "compliance": "Conformidade",
+      "account": "Conta",
+      "help": "Ajuda"
+    },
+    "items": {
+      "dashboard": "Painel",
+      "live": "Mapa em tempo real",
+      "drivers": "Todos os motoristas",
+      "driversNew": "Adicionar motorista",
+      "driversPending": "Verificação pendente",
+      "driversActive": "Ativos",
+      "driversSuspended": "Suspensos",
+      "driversRejected": "Rejeitados",
+      "vehicles": "Todos os veículos",
+      "vehiclesNew": "Adicionar veículo",
+      "vehiclesExpiring": "Documentos a caducar",
+      "rides": "Todas as viagens",
+      "ridesOngoing": "Em curso",
+      "ridesScheduled": "Agendadas",
+      "ridesCompleted": "Concluídas",
+      "ridesCancelled": "Canceladas",
+      "earnings": "Visão geral de ganhos",
+      "settlements": "Liquidações",
+      "payouts": "Pagamentos aos motoristas",
+      "payments": "Histórico de pagamentos",
+      "performance": "Desempenho dos motoristas",
+      "reviews": "Avaliações",
+      "zones": "Zonas",
+      "safetyAlerts": "Alertas de emergência",
+      "safetyInsights": "Análise de incidentes",
+      "documents": "Documentos",
+      "documentsExpiring": "A caducar em 30 dias",
+      "profile": "Perfil da empresa",
+      "agreement": "Contrato",
+      "bank": "Banco e pagamentos",
+      "notifications": "Notificações",
+      "activity": "Registo de atividade",
+      "password": "Alterar palavra-passe",
+      "support": "Chat de suporte"
+    }
+  },
+  "shell": {
+    "skipToContent": "Saltar para o conteúdo",
+    "mainMenu": "Menu principal",
+    "openMenu": "Abrir menu",
+    "breadcrumb": "Navegação estrutural",
+    "collapseSidebar": "Recolher barra lateral",
+    "expandSidebar": "Expandir barra lateral",
+    "search": "Pesquisar…",
+    "searchLabel": "Pesquisar (Ctrl+K)",
+    "searchTitle": "Pesquisar",
+    "searchDescription": "Ir para uma página",
+    "searchPlaceholder": "Pesquisar páginas…",
+    "language": "Idioma",
+    "lightMode": "Mudar para modo claro",
+    "darkMode": "Mudar para modo escuro",
+    "notifications": "Notificações",
+    "notificationsLabel": "Notificações ({count} novas)",
+    "newCount": "{count} novas",
+    "accountMenu": "Menu da conta",
+    "logout": "Terminar sessão",
+    "alerts": {
+      "sos": "{driver} ativou o SOS durante uma viagem",
+      "documents": "{count} documentos caducam nos próximos 30 dias",
+      "vehicle": "A DeliGo aprovou o veículo {plate}",
+      "settlement": "Liquidação {period} paga"
+    },
+    "seeAllNotifications": "Ver todas as notificações",
+    "attention": {
+      "label": "Requer atenção",
+      "sos": "{count, plural, one {# SOS aberto} other {# SOS abertos}}",
+      "expiring": "{count, plural, one {# documento a caducar} other {# documentos a caducar}}"
+    },
+    "sampleData": "Dados de exemplo",
+    "sampleDataHint": "Tem sessão iniciada com a sua conta real. Os ecrãs do painel ainda mostram dados de exemplo até estarem ligados à API."
+  },
+  "placeholder": {
+    "badge": "Disponível na {phase}",
+    "body": "Este módulo faz parte do plano do protótipo e será construído na fase {phase}."
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "body": "A página que procura não existe ou foi movida.",
+    "home": "Ir para o painel"
+  },
+  "feedback": {
+    "emptyTitle": "Ainda não há nada aqui",
+    "emptyFiltered": "Nenhum resultado corresponde aos filtros",
+    "emptyFilteredHint": "Experimente outra pesquisa ou limpe os filtros.",
+    "errorTitle": "Algo correu mal",
+    "errors": {
+      "NETWORK": "Não foi possível contactar o servidor. Verifique a ligação e tente novamente.",
+      "NOT_FOUND": "Este registo não existe ou foi removido.",
+      "VALIDATION": "Alguns valores não são válidos.",
+      "CONFLICT": "Esta ação não é possível no estado atual do registo.",
+      "FORBIDDEN": "Não tem permissão para fazer isto.",
+      "UNKNOWN": "Erro inesperado.",
+      "UNAUTHORIZED": "A sua sessão terminou. Inicie sessão novamente.",
+      "RATE_LIMITED": "Demasiadas tentativas. Aguarde alguns minutos e tente novamente."
+    },
+    "noAccessTitle": "Sem acesso",
+    "noAccessBody": "O estado da sua conta ainda não permite abrir esta página.",
+    "notFoundTitle": "Não encontrado",
+    "noAccessHome": "Ir para o painel"
+  },
+  "public": {
+    "nav": {
+      "home": "Início",
+      "about": "Sobre nós",
+      "learnMore": "Como funciona",
+      "cities": "Cidades",
+      "contact": "Contacto",
+      "login": "Entrar",
+      "dashboard": "Painel",
+      "becomePartner": "Seja parceiro",
+      "menu": "Abrir menu",
+      "mainMenu": "Menu principal",
+      "homeLink": "DeliGo Frotas — início"
+    },
+    "footer": {
+      "about": "A plataforma da DeliGo para operadores TVDE gerirem condutores, viaturas, viagens e pagamentos num só lugar.",
+      "quickLinks": "Ligações rápidas",
+      "legal": "Legal",
+      "contact": "Contacte-nos",
+      "email": "E-mail",
+      "phone": "Telefone",
+      "followUs": "Siga-nos",
+      "complaintsBook": "Livro de Reclamações",
+      "rights": "© {year} DeliGo. Todos os direitos reservados.",
+      "tagline": "Mobilidade de confiança em Portugal.",
+      "security": "Segurança",
+      "privacy": "Política de privacidade",
+      "terms": "Termos de serviço",
+      "cookies": "Política de cookies",
+      "newTab": "(abre num novo separador)"
+    },
+    "cookies": {
+      "label": "Aviso de cookies",
+      "text": "Usamos cookies essenciais para o site funcionar e, com a sua autorização, cookies de análise para o melhorar.",
+      "accept": "Aceitar",
+      "reject": "Rejeitar",
+      "more": "Saber mais"
+    },
+    "home": {
+      "meta": {
+        "title": "Faça crescer a sua frota TVDE",
+        "description": "Registe a sua empresa TVDE na DeliGo: mais viagens para os seus condutores, toda a frota num só painel e liquidações semanais."
+      },
+      "hero": {
+        "badge": "Para operadores TVDE",
+        "titleStart": "Faça crescer a sua",
+        "titleHighlight": "frota TVDE",
+        "titleEnd": "com a DeliGo",
+        "text": "Junte a sua empresa à rede de mobilidade da DeliGo. Os seus condutores recebem mais viagens e a sua equipa gere tudo — condutores, viaturas, documentos e pagamentos — num só painel.",
+        "primary": "Seja parceiro",
+        "secondary": "Entrar",
+        "trust1Title": "Liquidações semanais",
+        "trust1Text": "Transferência SEPA todas as semanas",
+        "trust2Title": "Parceiros verificados",
+        "trust2Text": "Licença TVDE e documentos validados",
+        "cardTitle": "A sua frota, em tempo real",
+        "cardOnline": "Condutores online",
+        "cardRides": "Viagens hoje",
+        "cardEarnings": "Ganhos da semana",
+        "cardNote": "Exemplo ilustrativo",
+        "cardLive": "Ao vivo"
+      },
+      "steps": {
+        "title": "Como funciona",
+        "text": "Da inscrição à primeira viagem em quatro passos.",
+        "s1": {
+          "title": "Registe a empresa",
+          "text": "Crie a conta, indique os dados da empresa e envie a licença de operador TVDE."
+        },
+        "s2": {
+          "title": "Adicione condutores e viaturas",
+          "text": "Registe os seus condutores com certificado TVDE e as viaturas com seguro e inspeção."
+        },
+        "s3": {
+          "title": "Aprovação da DeliGo",
+          "text": "A nossa equipa valida os documentos e aprova a empresa, os condutores e as viaturas."
+        },
+        "s4": {
+          "title": "Conduza e receba",
+          "text": "Os condutores aceitam viagens na app e a DeliGo liquida os ganhos da frota todas as semanas."
+        }
+      },
+      "benefits": {
+        "title": "Porquê a DeliGo",
+        "text": "Tudo o que um operador TVDE precisa para crescer com menos trabalho administrativo.",
+        "b1": {
+          "title": "Mais viagens",
+          "text": "Os seus condutores recebem pedidos de clientes DeliGo em Lisboa, Porto e Faro."
+        },
+        "b2": {
+          "title": "Toda a frota num só painel",
+          "text": "Condutores, viaturas, viagens e documentos, com alertas antes de qualquer documento caducar."
+        },
+        "b3": {
+          "title": "Liquidações semanais",
+          "text": "Veja cada viagem, a comissão e o valor líquido. Pague os seus condutores e registe tudo."
+        },
+        "b4": {
+          "title": "Acompanhamento e segurança",
+          "text": "Mapa ao vivo da frota e alertas SOS dos condutores no momento em que acontecem."
+        }
+      },
+      "faq": {
+        "title": "Perguntas frequentes",
+        "text": "Não encontra a resposta? Fale connosco.",
+        "q1": {
+          "q": "Quem se pode registar como parceiro?",
+          "a": "Empresas com licença de operador TVDE válida emitida pelo IMT, sede em Portugal e NIPC ativo."
+        },
+        "q2": {
+          "q": "Que documentos são necessários?",
+          "a": "Da empresa: certidão permanente, licença de operador TVDE, comprovativo de NIF e de IBAN. Dos condutores: carta de condução, certificado TVDE, documento de identificação e registo criminal. Das viaturas: seguro, inspeção (IPO) e DUA."
+        },
+        "q3": {
+          "q": "Quanto tempo demora a aprovação?",
+          "a": "Normalmente 2 a 5 dias úteis depois de enviar todos os documentos. Pode acompanhar o estado no painel."
+        },
+        "q4": {
+          "q": "Como funcionam as liquidações?",
+          "a": "Todas as semanas (segunda a domingo) a DeliGo soma as viagens concluídas da frota, desconta a comissão e transfere o valor líquido para o IBAN da empresa."
+        },
+        "q5": {
+          "q": "Como são pagos os condutores?",
+          "a": "A frota paga aos seus condutores, por transferência ou em numerário, e regista cada pagamento no painel para ter o histórico sempre em ordem."
+        },
+        "q6": {
+          "q": "Posso gerir a frota no telemóvel?",
+          "a": "Sim. O painel funciona no computador, tablet e telemóvel."
+        }
+      },
+      "cta": {
+        "title": "Pronto para pôr a sua frota na estrada?",
+        "text": "O registo é gratuito e demora cerca de 15 minutos.",
+        "primary": "Seja parceiro",
+        "secondary": "Fale connosco"
+      }
+    },
+    "about": {
+      "meta": {
+        "title": "Sobre nós",
+        "description": "A missão da DeliGo: mobilidade partilhada segura e justa em Portugal, com os operadores TVDE."
+      },
+      "eyebrow": "Sobre a DeliGo",
+      "title": "Mobilidade partilhada, feita com quem conduz",
+      "intro": "A DeliGo liga clientes a condutores profissionais em todo o país. Trabalhamos com operadores TVDE porque acreditamos que frotas bem geridas fazem viagens melhores.",
+      "mission": {
+        "title": "A nossa missão",
+        "text": "Dar a cada operador TVDE as ferramentas para crescer de forma transparente: mais viagens, pagamentos claros e menos papelada."
+      },
+      "vision": {
+        "title": "A nossa visão",
+        "text": "Ser a plataforma de mobilidade de referência em Portugal, conhecida pela segurança dos clientes e pelo respeito pelos condutores."
+      },
+      "values": {
+        "title": "Os nossos valores",
+        "v1": {
+          "title": "Condutores em primeiro lugar",
+          "text": "Regras claras, ganhos visíveis e apoio quando é preciso."
+        },
+        "v2": {
+          "title": "Presença nacional",
+          "text": "Começámos em Lisboa, Porto e Faro e estamos a chegar a mais cidades."
+        },
+        "v3": {
+          "title": "Segurança e inovação",
+          "text": "Documentos verificados, alertas SOS e tecnologia ao serviço de cada viagem."
+        }
+      }
+    },
+    "learnMore": {
+      "meta": {
+        "title": "Como funciona",
+        "description": "Conheça o painel de frota da DeliGo: condutores, viaturas, viagens, mapa ao vivo, liquidações, pagamentos, documentos e segurança."
+      },
+      "eyebrow": "O painel de frota",
+      "title": "Tudo o que a sua frota precisa, num só lugar",
+      "intro": "Um painel feito para operadores TVDE. Veja o que pode fazer depois de a sua empresa ser aprovada.",
+      "f1": {
+        "title": "Condutores",
+        "text": "Adicione condutores, envie os documentos e acompanhe a aprovação, a avaliação e o desempenho de cada um."
+      },
+      "f2": {
+        "title": "Viaturas",
+        "text": "Registe viaturas por categoria, atribua-as a condutores e saiba quando o seguro ou a inspeção vão caducar."
+      },
+      "f3": {
+        "title": "Viagens",
+        "text": "Todas as viagens da frota com estado, percurso, tarifa detalhada e avaliação do cliente."
+      },
+      "f4": {
+        "title": "Mapa ao vivo",
+        "text": "Veja onde estão os seus condutores e que viagens estão a decorrer agora."
+      },
+      "f5": {
+        "title": "Ganhos e liquidações",
+        "text": "Liquidações semanais com cada viagem, a comissão da DeliGo e o valor líquido. Assinale qualquer discrepância."
+      },
+      "f6": {
+        "title": "Pagamentos aos condutores",
+        "text": "Registe o que paga a cada condutor, por transferência ou em numerário, com comprovativo."
+      },
+      "f7": {
+        "title": "Documentos e conformidade",
+        "text": "Um só lugar para todos os documentos, com avisos 30 dias antes de caducarem."
+      },
+      "f8": {
+        "title": "Segurança",
+        "text": "Receba os alertas SOS dos condutores com localização e acompanhe cada ocorrência."
+      },
+      "ctaTitle": "Quer ver o painel por dentro?",
+      "ctaText": "Registe a sua empresa ou fale connosco para uma demonstração."
+    },
+    "cities": {
+      "meta": {
+        "title": "Cidades",
+        "description": "Cidades onde a DeliGo opera viagens e onde a sua frota TVDE pode trabalhar."
+      },
+      "eyebrow": "Onde estamos",
+      "title": "Cidades DeliGo",
+      "intro": "A sua frota pode trabalhar nas cidades onde a DeliGo já opera viagens. Estamos a chegar a mais.",
+      "active": "Ativa",
+      "soon": "Brevemente",
+      "lisboa": {
+        "name": "Lisboa",
+        "text": "Área metropolitana, incluindo o Aeroporto Humberto Delgado."
+      },
+      "porto": {
+        "name": "Porto",
+        "text": "Grande Porto, incluindo o Aeroporto Francisco Sá Carneiro."
+      },
+      "faro": {
+        "name": "Faro",
+        "text": "Faro e Algarve central, incluindo o Aeroporto de Faro."
+      },
+      "braga": {
+        "name": "Braga",
+        "text": "Em preparação."
+      },
+      "coimbra": {
+        "name": "Coimbra",
+        "text": "Em preparação."
+      },
+      "setubal": {
+        "name": "Setúbal",
+        "text": "Em preparação."
+      },
+      "sample": "Lista de exemplo — a DeliGo confirma as cidades.",
+      "missingTitle": "A sua cidade não está na lista?",
+      "missingText": "Diga-nos onde opera a sua frota. Avisamos quando a DeliGo chegar.",
+      "missingCta": "Fale connosco"
+    },
+    "contact": {
+      "meta": {
+        "title": "Contacto",
+        "description": "Fale com a equipa de parceiros da DeliGo sobre a sua frota TVDE."
+      },
+      "eyebrow": "Contacto",
+      "title": "Fale connosco",
+      "intro": "Tem dúvidas sobre o registo, os documentos ou as liquidações? A nossa equipa de parceiros responde em 1 dia útil.",
+      "form": {
+        "title": "Envie-nos uma mensagem",
+        "name": "Nome",
+        "email": "E-mail",
+        "phone": "Telefone (opcional)",
+        "company": "Empresa (opcional)",
+        "message": "Mensagem",
+        "submit": "Enviar mensagem",
+        "sending": "A enviar…",
+        "successTitle": "Mensagem enviada",
+        "successText": "Obrigado, {name}. Respondemos para {email} em 1 dia útil.",
+        "demoNote": "Demonstração: nenhuma mensagem foi enviada.",
+        "again": "Enviar outra mensagem",
+        "required": "Campo obrigatório.",
+        "invalidEmail": "Indique um e-mail válido.",
+        "invalidPhone": "Indique um telefone válido, por exemplo +351 912 345 678.",
+        "tooShort": "Escreva pelo menos 10 caracteres."
+      },
+      "details": {
+        "title": "Outros contactos",
+        "email": "E-mail",
+        "phone": "Telefone",
+        "hours": "Horário",
+        "hoursText": "Segunda a sexta, 9h–18h",
+        "address": "Morada",
+        "addressText": "Lisboa, Portugal"
+      }
+    },
+    "security": {
+      "meta": {
+        "title": "Segurança",
+        "description": "Como a DeliGo protege os dados da sua frota e dos seus condutores."
+      },
+      "eyebrow": "Segurança",
+      "title": "Os dados da sua frota, protegidos",
+      "intro": "Tratamos os dados das empresas, condutores e clientes com o cuidado que exigem — e de acordo com o RGPD.",
+      "s1": {
+        "title": "Conta segura",
+        "text": "Palavras-passe fortes, verificação do e-mail e fim de sessão automático por inatividade."
+      },
+      "s2": {
+        "title": "RGPD",
+        "text": "Só pedimos os dados necessários. Os clientes aparecem com o primeiro nome e a inicial do apelido."
+      },
+      "s3": {
+        "title": "Acesso controlado",
+        "text": "Cada frota vê apenas os seus condutores, viaturas e viagens. Dados bancários aparecem mascarados."
+      },
+      "s4": {
+        "title": "Encriptação",
+        "text": "Todas as ligações usam HTTPS, e os documentos enviados são guardados encriptados."
+      },
+      "s5": {
+        "title": "Registo de atividade",
+        "text": "Cada alteração feita no painel fica registada, com data e dispositivo."
+      },
+      "s6": {
+        "title": "Reportar um problema",
+        "text": "Encontrou uma falha de segurança? Escreva para security@deligo.pt."
+      }
+    },
+    "legal": {
+      "placeholder": "Texto provisório — a versão final será fornecida pela equipa jurídica da DeliGo.",
+      "updated": "Última atualização: {date}",
+      "privacy": {
+        "meta": {
+          "title": "Política de privacidade",
+          "description": "Como a DeliGo recolhe e trata os dados pessoais dos parceiros de frota."
+        },
+        "title": "Política de privacidade",
+        "s1": {
+          "title": "Quem somos",
+          "text": "A DeliGo é responsável pelo tratamento dos dados recolhidos neste site e no painel de frota."
+        },
+        "s2": {
+          "title": "Que dados recolhemos",
+          "text": "Dados da empresa e do gestor, dos condutores e das viaturas, necessários para cumprir a lei TVDE e pagar as liquidações."
+        },
+        "s3": {
+          "title": "Os seus direitos",
+          "text": "Pode pedir acesso, retificação ou apagamento dos seus dados escrevendo para privacy@deligo.pt."
+        }
+      },
+      "terms": {
+        "meta": {
+          "title": "Termos de serviço",
+          "description": "As condições de utilização do painel de frota da DeliGo."
+        },
+        "title": "Termos de serviço",
+        "s1": {
+          "title": "Aceitação",
+          "text": "Ao registar a sua empresa aceita estes termos e o contrato de parceria assinado no registo."
+        },
+        "s2": {
+          "title": "Obrigações do operador",
+          "text": "Manter válidos a licença TVDE, os documentos dos condutores e das viaturas, e os dados bancários."
+        },
+        "s3": {
+          "title": "Pagamentos",
+          "text": "A DeliGo liquida semanalmente as viagens concluídas, deduzida a comissão acordada."
+        }
+      },
+      "cookiesPolicy": {
+        "meta": {
+          "title": "Política de cookies",
+          "description": "Que cookies o site e o painel de frota da DeliGo utilizam."
+        },
+        "title": "Política de cookies",
+        "s1": {
+          "title": "Cookies essenciais",
+          "text": "Guardam a sessão, o idioma e as preferências do painel. Não podem ser desligados."
+        },
+        "s2": {
+          "title": "Cookies de análise",
+          "text": "Só com o seu consentimento: ajudam-nos a perceber como o site é usado."
+        },
+        "s3": {
+          "title": "Alterar a escolha",
+          "text": "Pode mudar a sua escolha a qualquer momento limpando os dados do site no navegador."
+        }
+      }
+    }
+  },
+  "data": {
+    "rowsPerPage": "Linhas por página",
+    "range": "{from}–{to} de {total}",
+    "firstPage": "Primeira página",
+    "previousPage": "Página anterior",
+    "nextPage": "Página seguinte",
+    "lastPage": "Última página",
+    "page": "Página {page} de {pages}",
+    "columns": "Colunas",
+    "selectAll": "Selecionar todos nesta página",
+    "selectRow": "Selecionar linha",
+    "selected": "{count, plural, one {# selecionado} other {# selecionados}}",
+    "clearSelection": "Limpar seleção",
+    "rowActions": "Ações da linha",
+    "sortBy": "Ordenar por {column}",
+    "updating": "A atualizar…"
+  },
+  "dates": {
+    "any": "Qualquer data",
+    "today": "Hoje",
+    "yesterday": "Ontem",
+    "7d": "Últimos 7 dias",
+    "30d": "Últimos 30 dias",
+    "custom": "Intervalo personalizado",
+    "pickRange": "Escolha o primeiro e o último dia"
+  },
+  "export": {
+    "label": "Exportar",
+    "csv": "CSV (.csv)",
+    "xlsx": "Excel (.xlsx)",
+    "preparing": "A preparar a exportação…",
+    "done": "{count, plural, one {# linha exportada} other {# linhas exportadas}}",
+    "failed": "A exportação falhou"
+  },
+  "activity": {
+    "empty": "Ainda sem atividade.",
+    "by": "por {name}"
+  },
+  "auth": {
+    "password": {
+      "show": "Mostrar palavra-passe",
+      "hide": "Ocultar palavra-passe"
+    },
+    "signedOut": "Sessão terminada.",
+    "welcome": "Bem-vindo de volta, {name}.",
+    "brand": {
+      "title": "A sua frota, num só lugar",
+      "body": "Motoristas, viaturas, viagens e ganhos da sua frota TVDE na DeliGo.",
+      "live": "Veja os seus motoristas em direto no mapa",
+      "verify": "Mantenha cartas e documentos válidos",
+      "finance": "Liquidações semanais e pagamentos a motoristas",
+      "footer": "Protótipo com dados de exemplo — sem contas, viagens ou pagamentos reais.",
+      "footerApi": "O início de sessão usa a sua conta DeliGo real; os ecrãs do painel ainda mostram dados de exemplo."
+    },
+    "login": {
+      "metaTitle": "Entrar",
+      "title": "Entrar",
+      "subtitle": "Use a sua conta de parceiro de frota DeliGo.",
+      "email": "E-mail",
+      "password": "Palavra-passe",
+      "forgot": "Esqueceu-se da palavra-passe?",
+      "submit": "Entrar",
+      "submitting": "A entrar…",
+      "noAccount": "Ainda não é parceiro de frota?",
+      "signUp": "Criar uma conta",
+      "errors": {
+        "required": "Obrigatório.",
+        "email": "Introduza um e-mail válido.",
+        "credentials": "O e-mail ou a palavra-passe estão incorretos. {count, plural, one {Resta # tentativa} other {Restam # tentativas}} antes de a conta ser bloqueada durante 15 minutos.",
+        "locked": "Demasiadas palavras-passe erradas. Por segurança, a entrada está bloqueada até às {time} (daqui a {minutes, plural, one {# minuto} other {# minutos}}). Também pode redefinir a palavra-passe.",
+        "deviceExpired": "Demorou demasiado tempo. Entre novamente.",
+        "apiCredentials": "O e-mail ou a palavra-passe estão incorretos.",
+        "wrongApp": "Esta conta não é uma conta de parceiro de frota. Motoristas e clientes usam a app DeliGo.",
+        "blocked": "Esta conta não pode iniciar sessão agora (suspensa ou inativa). Contacte o suporte DeliGo.",
+        "rateLimited": "Demasiadas tentativas. Tente novamente dentro de {minutes, plural, one {# minuto} other {# minutos}}."
+      },
+      "notices": {
+        "expired": "A sua sessão terminou. Entre novamente para continuar onde estava.",
+        "reset": "Palavra-passe alterada e todos os dispositivos desligados. Entre com a nova palavra-passe."
+      },
+      "remember": "Manter sessão iniciada durante 30 dias"
+    },
+    "devices": {
+      "title": "Demasiados dispositivos",
+      "body": "Esta conta já tem sessão iniciada em {limit} dispositivos, o máximo permitido. Termine uma para continuar aqui.",
+      "signedIn": "Entrou {date}",
+      "lastActive": "Ativo {time}",
+      "oldest": "Mais antigo",
+      "signOutOldest": "Terminar a mais antiga e continuar",
+      "signOutThis": "Terminar esta",
+      "cancel": "Cancelar",
+      "continuing": "A entrar…"
+    },
+    "demo": {
+      "title": "Contas de demonstração",
+      "hint": "Escolha uma conta para preencher o formulário. Qualquer palavra-passe serve.",
+      "roles": {
+        "main": "Demo principal",
+        "deviceLimit": "Limite de dispositivos",
+        "state": "Estado da conta"
+      },
+      "wrongTitle": "Palavra-passe errada",
+      "wrongHint": "Preenche “{password}”, que falha sempre: 5 tentativas bloqueiam o e-mail durante 15 minutos.",
+      "wrongFill": "Usar uma palavra-passe errada",
+      "shortSessions": "Terminar sessão após 1 minuto sem atividade",
+      "shortSessionsHint": "Mostra rapidamente a sessão expirada (normalmente 30 minutos).",
+      "reset": "Repor a demonstração",
+      "resetDone": "Bloqueios, dispositivos, registos e alterações de registo repostos."
+    },
+    "forgot": {
+      "metaTitle": "Recuperar palavra-passe",
+      "title": "Redefinir a palavra-passe",
+      "subtitle": "Introduza o e-mail da sua conta de frota e enviamos-lhe uma ligação para escolher uma nova palavra-passe.",
+      "submit": "Enviar ligação",
+      "sending": "A enviar…",
+      "sentTitle": "Verifique o seu e-mail",
+      "sentBody": "Se {email} pertencer a uma conta de frota DeliGo, enviámos uma ligação para redefinir a palavra-passe. A ligação é válida durante 30 minutos.",
+      "demoLink": "Demo: não é enviado nenhum e-mail — abra a ligação aqui.",
+      "openLink": "Abrir a ligação",
+      "demoNoAccount": "Demo: nenhuma conta de frota usa este e-mail, por isso não foi criada nenhuma ligação.",
+      "tryAnother": "Usar outro e-mail",
+      "back": "Voltar a entrar"
+    },
+    "reset": {
+      "metaTitle": "Nova palavra-passe",
+      "title": "Escolha uma nova palavra-passe",
+      "subtitle": "Para {email}. A ligação é válida até às {time}.",
+      "password": "Nova palavra-passe",
+      "confirm": "Confirme a palavra-passe",
+      "submit": "Guardar palavra-passe",
+      "saving": "A guardar…",
+      "mismatch": "As palavras-passe não coincidem.",
+      "rulesTitle": "A palavra-passe precisa de",
+      "rules": {
+        "length": "Pelo menos {min} caracteres",
+        "cases": "Letras maiúsculas e minúsculas",
+        "number": "Um número",
+        "symbol": "Um símbolo, como ! ? # ou @"
+      },
+      "weak": "A palavra-passe ainda não cumpre todas as regras.",
+      "signsOut": "Ao guardar, termina a sessão em todos os dispositivos.",
+      "invalidTitle": "Esta ligação não funciona",
+      "invalid": "A ligação não é válida. Peça uma nova.",
+      "expired": "A ligação expirou ou já foi usada. Peça uma nova.",
+      "requestNew": "Pedir uma nova ligação"
+    },
+    "session": {
+      "warningTitle": "Ainda está aí?",
+      "warningBody": "Por segurança, a sessão termina dentro de {time} por falta de atividade.",
+      "stay": "Manter sessão",
+      "signOutNow": "Terminar sessão",
+      "expiredTitle": "A sua sessão terminou",
+      "expiredIdle": "A sessão terminou após {minutes, plural, one {# minuto} other {# minutos}} sem atividade. Entre novamente para continuar onde estava.",
+      "expiredEnded": "A sessão foi terminada noutro separador ou já não é válida. Entre novamente para continuar.",
+      "signInAgain": "Entrar novamente"
+    },
+    "blocked": {
+      "metaTitle": "Conta bloqueada",
+      "title": "A sua conta de frota está bloqueada",
+      "body": "A DeliGo bloqueou {company}. Enquanto estiver bloqueada, o painel e as viagens da frota dos seus motoristas estão indisponíveis.",
+      "reason": "Motivo da DeliGo",
+      "since": "Bloqueada a {date}",
+      "contactTitle": "Fale com a DeliGo",
+      "contactBody": "Se acha que é um erro, ou para resolver o problema, contacte o apoio a parceiros DeliGo.",
+      "signOut": "Terminar sessão"
+    },
+    "onboarding": {
+      "metaTitle": "Tornar-se parceiro de frota",
+      "title": "Tornar-se parceiro de frota",
+      "signedInAs": "Sessão de {name} · {company}",
+      "statusTitle": "Estado do registo",
+      "statusBody": "Estado da conta: ",
+      "rejectedReason": "Motivo da DeliGo",
+      "fixSteps": "Passos a corrigir",
+      "submittedAt": "Enviado a {date}",
+      "signedInAsName": "Sessão iniciada como {name}"
+    }
+  },
+  "status": {
+    "account": {
+      "ACTIVE": "Ativo",
+      "SUSPENDED": "Suspenso",
+      "DEACTIVATED": "Desativado"
+    },
+    "driverVerification": {
+      "NOT_SUBMITTED": "Não submetido",
+      "PENDING_DOCS": "Documentos em falta",
+      "UNDER_REVIEW": "Em análise",
+      "APPROVED": "Aprovado",
+      "REJECTED": "Rejeitado",
+      "SUSPENDED": "Suspenso"
+    },
+    "credential": {
+      "VALID": "Válido",
+      "EXPIRING_SOON": "A expirar",
+      "EXPIRED": "Expirado",
+      "MISSING": "Em falta"
+    },
+    "vehicleApproval": {
+      "PENDING_REVIEW": "Por rever",
+      "APPROVED": "Aprovado",
+      "REJECTED": "Rejeitado",
+      "SUSPENDED": "Suspenso"
+    },
+    "vehicleOperational": {
+      "ACTIVE": "Ativo",
+      "INACTIVE": "Inativo",
+      "SUSPENDED": "Suspenso"
+    },
+    "ride": {
+      "SCHEDULED": "Agendada",
+      "REQUESTED": "Pedida",
+      "SEARCHING": "A procurar motorista",
+      "ACCEPTED": "Motorista atribuído",
+      "DRIVER_ARRIVING": "Motorista a caminho",
+      "DRIVER_ARRIVED": "Motorista no local",
+      "IN_PROGRESS": "Em curso",
+      "COMPLETED": "Concluída",
+      "CANCELLED": "Cancelada",
+      "EXPIRED": "Expirada",
+      "EMERGENCY": "Emergência"
+    },
+    "settlement": {
+      "PENDING": "Pendente",
+      "PROCESSING": "A processar",
+      "COMPLETED": "Concluída",
+      "FAILED": "Falhada"
+    },
+    "document": {
+      "PENDING": "Pendente",
+      "APPROVED": "Aprovado",
+      "REJECTED": "Rejeitado",
+      "EXPIRED": "Expirado"
+    },
+    "fleetAccount": {
+      "PENDING": "Em registo",
+      "SUBMITTED": "Em análise",
+      "APPROVED": "Aprovada",
+      "REJECTED": "Recusada",
+      "BLOCKED": "Bloqueada"
+    },
+    "agreement": {
+      "PENDING": "Por assinar",
+      "PARTY_SIGNED": "Assinado pela frota",
+      "SIGNED": "Assinado",
+      "REJECTED": "Recusado"
+    },
+    "driverPayout": {
+      "PENDING": "Pendente",
+      "PROCESSING": "Em processamento",
+      "PAID": "Pago",
+      "REJECTED": "Recusado"
+    },
+    "sos": {
+      "OPEN": "Aberto",
+      "ACKNOWLEDGED": "Visto",
+      "RESOLVED": "Resolvido"
+    },
+    "supportThread": {
+      "OPEN": "Aberto",
+      "WAITING": "À sua espera",
+      "RESOLVED": "Resolvido"
+    },
+    "discrepancy": {
+      "OPEN": "Aberta",
+      "RESOLVED": "Resolvida"
+    },
+    "changeRequest": {
+      "PENDING": "Pendente",
+      "APPROVED": "Aprovado",
+      "REJECTED": "Recusado"
+    },
+    "requirement": {
+      "OK": "Válido",
+      "PENDING": "Em análise",
+      "REJECTED": "Recusado",
+      "EXPIRED": "Caducado",
+      "MISSING": "Em falta"
+    }
+  },
+  "enums": {
+    "rideCategory": {
+      "ECONOMY": "Económico",
+      "COMFORT": "Conforto",
+      "PREMIUM": "Premium"
+    },
+    "vehicleType": {
+      "SUV": "SUV",
+      "Sedan": "Berlina",
+      "Hatchback": "Utilitário",
+      "Micro": "Citadino",
+      "Motorcycle": "Mota",
+      "PickupTruck": "Pick-up"
+    },
+    "vehicleColour": {
+      "BLACK": "Preto",
+      "WHITE": "Branco",
+      "GREY": "Cinzento",
+      "SILVER": "Prateado",
+      "BLUE": "Azul",
+      "RED": "Vermelho",
+      "GREEN": "Verde",
+      "BEIGE": "Bege"
+    },
+    "paymentMethod": {
+      "CARD": "Cartão",
+      "MB_WAY": "MB WAY",
+      "APPLE_PAY": "Apple Pay",
+      "GOOGLE_PAY": "Google Pay",
+      "WALLET": "Carteira",
+      "CASH": "Numerário"
+    },
+    "documentType": {
+      "or": "ou",
+      "DRIVING_LICENCE": "Carta de condução",
+      "TVDE_CERTIFICATE": "Certificado TVDE",
+      "ID_CARD": "Cartão de cidadão",
+      "RESIDENCE_PERMIT": "Autorização de residência",
+      "CRIMINAL_RECORD": "Registo criminal",
+      "NIF_PROOF": "Comprovativo de NIF",
+      "IBAN_PROOF": "Comprovativo de IBAN",
+      "INSURANCE": "Seguro",
+      "INSPECTION": "Inspeção (IPO)",
+      "VEHICLE_REGISTRATION": "Documento Único Automóvel (DUA)",
+      "COMPANY_CERTIFICATE": "Certidão da empresa",
+      "MANAGER_PHOTO": "Fotografia do gestor",
+      "ID_FRONT": "Identificação (frente)",
+      "ID_BACK": "Identificação (verso)",
+      "PROOF_OF_ADDRESS": "Comprovativo de morada",
+      "TVDE_OPERATOR_LICENCE": "Licença de operador TVDE"
+    },
+    "documentOwner": {
+      "FLEET": "Frota",
+      "DRIVER": "Condutor",
+      "VEHICLE": "Viatura"
+    },
+    "onboardingStep": {
+      "ACCOUNT": "Conta",
+      "VERIFY_EMAIL": "Verificar e-mail",
+      "PERSONAL": "Dados pessoais",
+      "BUSINESS": "Dados da empresa",
+      "LOCATION": "Localização",
+      "DOCUMENTS": "Documentos",
+      "BANK": "Dados bancários",
+      "AGREEMENT": "Contrato",
+      "STATUS": "Estado do registo"
+    }
+  },
+  "validation": {
+    "required": "Campo obrigatório.",
+    "nif": "NIF inválido.",
+    "nipc": "NIPC inválido — o número da empresa começa por 5, 6, 8 ou 9.",
+    "iban": "IBAN inválido — deve ser um IBAN português (PT50…).",
+    "plate": "Matrícula inválida (ex.: AA-00-AA).",
+    "postalCode": "Código postal inválido (ex.: 1000-123).",
+    "mobile": "Telemóvel inválido (ex.: +351 912 345 678).",
+    "fileType": "Formato não suportado. Use PDF, JPG ou PNG.",
+    "fileSize": "O ficheiro tem mais de 10 MB.",
+    "fileEmpty": "O ficheiro está vazio.",
+    "reason": "Escreva um motivo com pelo menos 10 caracteres.",
+    "taxId": "NIPC/NIF inválido — verifique os 9 dígitos.",
+    "email": "Introduza um e-mail válido.",
+    "emailTaken": "Já existe uma conta com este e-mail. Entre em vez disso.",
+    "passwordWeak": "A palavra-passe ainda não cumpre todas as regras.",
+    "terms": "Aceite os termos para continuar.",
+    "licenceNumber": "Use o formato 0000-0000-0000.",
+    "date": "Escolha uma data.",
+    "notExpired": "A licença tem de estar válida.",
+    "district": "Escolha o distrito.",
+    "pinRequired": "Coloque o pino no mapa.",
+    "pinOutside": "O pino tem de estar em Portugal.",
+    "pinFar": "O pino está longe do distrito escolhido — verifique a morada ou mova o pino.",
+    "signature": "Assine para continuar (desenhe ou carregue uma imagem).",
+    "accept": "Confirme que assina o contrato.",
+    "phone": "Número de telefone inválido (ex.: +351 211 234 567)."
+  },
+  "dialogs": {
+    "reasonLabel": "Motivo",
+    "reasonPlaceholder": "Explique o motivo — fica registado no histórico de auditoria.",
+    "reasonCount": "{count}/{min} caracteres no mínimo",
+    "reasonTooShort": "Escreva pelo menos {min} caracteres.",
+    "working": "A processar…"
+  },
+  "documents": {
+    "preview": {
+      "loading": "A abrir o documento…",
+      "title": "Documento",
+      "imageAlt": "Pré-visualização de {type}",
+      "pdf": "Documento PDF — o protótipo não mostra pré-visualização.",
+      "submitted": "Enviado",
+      "expires": "Expira",
+      "noExpiry": "Sem data de validade",
+      "reason": "Motivo indicado",
+      "history": "Histórico de análise"
+    },
+    "review": {
+      "SUBMITTED": "Enviado pela frota",
+      "PENDING": "Em análise na DeliGo",
+      "APPROVED": "Aprovado pela DeliGo",
+      "REJECTED": "Recusado pela DeliGo",
+      "EXPIRED": "Caducado",
+      "REPLACED": "Substituído por um novo ficheiro"
+    },
+    "by": {
+      "DELIGO": "DeliGo",
+      "FLEET": "A sua frota"
+    },
+    "upload": {
+      "sent": "Documento enviado para análise da DeliGo.",
+      "drop": "Arraste o ficheiro para aqui ou",
+      "browse": "escolha um ficheiro",
+      "hint": "PDF, JPG ou PNG até 10 MB",
+      "uploading": "A enviar… {percent}%",
+      "replace": "Substituir",
+      "remove": "Remover ficheiro",
+      "ready": "Pronto para enviar",
+      "label": "Ficheiro",
+      "expiresAt": "Data de validade",
+      "submit": "Enviar documento",
+      "uploadTitle": "Enviar {type}",
+      "replaceTitle": "Substituir {type}",
+      "description": "O documento vai para análise da DeliGo. Até ser aprovado, o atual continua no histórico."
+    },
+    "card": {
+      "preview": "Ver",
+      "replace": "Substituir",
+      "upload": "Enviar",
+      "expires": "Válido até {date}",
+      "expiresIn": "{days, plural, =0 {Caduca hoje} one {Caduca em # dia} other {Caduca em # dias}}",
+      "expiredAgo": "{days, plural, =0 {Caducou hoje} one {Caducou há # dia} other {Caducou há # dias}}",
+      "noExpiry": "Sem validade",
+      "missing": "Ainda não enviado",
+      "rejectedBy": "Motivo da DeliGo",
+      "submitted": "Enviado em {date}"
+    },
+    "requirements": {
+      "title": "Documentos obrigatórios",
+      "allOk": "Tudo em ordem.",
+      "unmet": "{count, plural, one {# documento precisa de atenção} other {# documentos precisam de atenção}}",
+      "or": "ou",
+      "notEligibleDriver": "Não pode conduzir até estes documentos estarem em ordem."
+    }
+  },
+  "masked": {
+    "reveal": "Mostrar",
+    "hide": "Ocultar",
+    "revealLabel": "Mostrar {label}",
+    "hideLabel": "Ocultar {label}"
+  },
+  "onboarding": {
+    "pendingTitle": "A sua conta ainda não está pronta",
+    "pendingBody": "Conclua estes passos do registo e envie-os. A DeliGo analisa a sua conta e o painel abre assim que for aprovada. O seu progresso fica guardado, por isso pode parar e voltar mais tarde.",
+    "loadErrorTitle": "Não foi possível carregar o seu registo",
+    "loadErrorBody": "Tente novamente. Se continuar a falhar, termine a sessão e inicie sessão de novo.",
+    "outOfStepBody": "O registo de exemplo neste navegador já não corresponde à sua conta. Reponha os dados de exemplo para recomeçar o registo.",
+    "resetSample": "Repor dados de exemplo",
+    "stepOf": "Passo {n} de {total}",
+    "progress": "Progresso do registo",
+    "state": {
+      "done": "concluído",
+      "current": "passo atual",
+      "todo": "por fazer"
+    },
+    "intro": {
+      "ACCOUNT": "Crie a conta com que vai gerir a sua frota na DeliGo. Demora cerca de 10 minutos; pode parar e voltar em qualquer passo.",
+      "VERIFY_EMAIL": "Confirme que o e-mail é seu.",
+      "PERSONAL": "O gestor da frota — a pessoa que a DeliGo contacta sobre esta conta.",
+      "BUSINESS": "Os dados legais da empresa e a licença de operador TVDE emitida pelo IMT.",
+      "LOCATION": "Onde fica a sede da empresa. Coloque o pino no mapa.",
+      "DOCUMENTS": "Envie cada documento em PDF, JPG ou PNG (até 10 MB). A DeliGo analisa-os depois de submeter.",
+      "BANK": "A conta onde a DeliGo paga as liquidações semanais da frota.",
+      "AGREEMENT": "Confirme o contrato de parceria criado a partir das suas respostas e assine-o. Ao assinar, o registo é enviado à DeliGo.",
+      "STATUS": "Em que ponto está o seu registo."
+    },
+    "back": "Voltar",
+    "saving": "A guardar…",
+    "saveContinue": "Guardar e continuar",
+    "errors": {
+      "notEditable": "Este passo não pode ser alterado agora. Recarregue a página para ver o estado atual."
+    },
+    "fields": {
+      "email": "E-mail",
+      "password": "Palavra-passe",
+      "firstName": "Nome",
+      "lastName": "Apelido",
+      "emailHint": "O e-mail da conta — não pode ser alterado aqui.",
+      "phone": "Telemóvel",
+      "phoneHint": "Telemóvel português, ex.: +351 912 345 678.",
+      "legalName": "Denominação social",
+      "commercialName": "Nome comercial",
+      "optional": "Opcional — o nome que motoristas e clientes veem, se for diferente.",
+      "licenceNumber": "Código da certidão permanente",
+      "licenceNumberHint": "Código de acesso, ex.: 1234-5678-9012.",
+      "nif": "NIPC / NIF",
+      "nifHint": "Número de identificação fiscal da empresa (9 dígitos).",
+      "tvdeLicenceNumber": "Licença de operador TVDE (IMT)",
+      "tvdeLicenceHint": "O número da licença no documento do IMT.",
+      "tvdeLicenceExpiresAt": "Licença válida até",
+      "holder": "Titular da conta",
+      "holderHint": "Normalmente, a denominação social da empresa.",
+      "iban": "IBAN",
+      "bankName": "Banco: {bank}",
+      "bankUnknown": "IBAN válido — o banco não está na nossa lista, mas não há problema.",
+      "bankHint": "O nome do banco aparece quando o IBAN estiver completo.",
+      "ibanProofHint": "O comprovativo de IBAN enviado no passo 6 tem de mostrar esta conta.",
+      "street": "Rua e número",
+      "postalCode": "Código postal",
+      "city": "Localidade",
+      "district": "Distrito",
+      "districtPlaceholder": "Escolha o distrito",
+      "country": "País",
+      "pin": "Sede no mapa",
+      "pinHint": "Clique no mapa ou arraste o pino para o local exato.",
+      "findOnMap": "Encontrar no mapa",
+      "noPin": "Ainda sem pino",
+      "pinNear": "O pino está em {district}.",
+      "useDistrict": "Usar {district}",
+      "contactPhone": "Telefone de contacto",
+      "contactPhoneHint": "Opcional — o telefone da empresa para a DeliGo contactar, ex.: +351 211 234 567."
+    },
+    "verify": {
+      "body": "Enviámos um código de 6 dígitos para {email}. É válido durante 10 minutos.",
+      "label": "Código",
+      "demoCode": "Demo: o código é {code}.",
+      "wrong": "O código não está correto. {count, plural, one {Resta # tentativa} other {Restam # tentativas}}.",
+      "paused": "Demasiados códigos errados. Tente novamente às {time} (daqui a {minutes, plural, one {# minuto} other {# minutos}}).",
+      "incomplete": "Introduza os 6 dígitos.",
+      "resend": "Enviar novo código",
+      "resendIn": "Novo código em {time}",
+      "resent": "Foi enviado um novo código para {email}.",
+      "submit": "Verificar",
+      "verifying": "A verificar…"
+    },
+    "documents": {
+      "remaining": "{count, plural, one {Falta enviar # documento.} other {Faltam enviar # documentos.}}",
+      "allSent": "Todos os documentos enviados. Ainda pode substituir qualquer um antes de submeter.",
+      "missing": "{count, plural, one {Envie o último documento para continuar.} other {Envie os # documentos em falta para continuar.}}",
+      "lockedAfterReview": "Agora só pode substituir os documentos recusados pela DeliGo.",
+      "error": "Não foi possível verificar os documentos. Tente novamente.",
+      "notReopened": "Não reaberto pela DeliGo"
+    },
+    "agreement": {
+      "docTitle": "Contrato de parceria de frota TVDE DeliGo",
+      "docMeta": "{id} · versão {version}",
+      "legalName": "Empresa",
+      "nif": "NIPC / NIF",
+      "commercialName": "Nome comercial",
+      "address": "Sede",
+      "country": "País",
+      "representative": "Assinado por",
+      "iban": "IBAN para liquidações",
+      "pdfNote": "O contrato completo (PDF) é gerado pela DeliGo com estes dados e a data de assinatura ({date}). Encontra-o depois em Conta → Contrato.",
+      "whoSigns": "Quem assina",
+      "signatory": {
+        "SELF": "Assino eu",
+        "AUTHORIZED_REPRESENTATIVE": "Um representante autorizado"
+      },
+      "signatoryHint": {
+        "SELF": "É o gerente ou sócio que pode obrigar a empresa.",
+        "AUTHORIZED_REPRESENTATIVE": "Outra pessoa assina com procuração."
+      },
+      "signerName": "Nome",
+      "repName": "Nome completo do representante",
+      "role": "Cargo",
+      "roleHint": "Ex.: Gerente, Sócio-gerente, Procurador.",
+      "signature": "Assinatura",
+      "draw": "Desenhar",
+      "upload": "Carregar imagem",
+      "padLabel": "Área de assinatura — desenhe a sua assinatura",
+      "uploadLabel": "Imagem da assinatura",
+      "imageOnly": "JPG ou PNG da assinatura em fundo branco.",
+      "stamp": "Carimbo da empresa",
+      "optional": "opcional",
+      "stampLabel": "Imagem do carimbo",
+      "accept": "Li o contrato e assino-o em nome de {company} como {name}.",
+      "submit": "Assinar e submeter",
+      "acceptApi": "Li o contrato, aceito os termos e a política de privacidade e assino-o em nome de {company}."
+    },
+    "create": {
+      "title": "Crie a sua conta de frota",
+      "terms": "Aceito os <terms>termos de serviço</terms> e a <privacy>política de privacidade</privacy>.",
+      "submit": "Criar conta",
+      "haveAccount": "Já tem conta?"
+    },
+    "status": {
+      "eyebrow": "Estado do registo",
+      "title": {
+        "PENDING": "Registo por terminar",
+        "SUBMITTED": "O seu registo está em análise",
+        "REJECTED": "A DeliGo pediu alterações",
+        "APPROVED": "A sua frota foi aprovada",
+        "BLOCKED": "Conta bloqueada"
+      },
+      "body": {
+        "PENDING": "Termine os passos para enviar o seu registo.",
+        "SUBMITTED": "A DeliGo está a verificar os dados e documentos de {company}. Receberá um e-mail com a decisão, normalmente em 2 dias úteis.",
+        "REJECTED": "Corrija o que a DeliGo indicou abaixo e envie o registo novamente.",
+        "APPROVED": "{company} já pode adicionar motoristas e viaturas e começar a operar.",
+        "BLOCKED": "Contacte o apoio DeliGo."
+      },
+      "approvedBody": "Bem-vindo à DeliGo Fleet. O seu painel está pronto.",
+      "openPanel": "Abrir o painel",
+      "reason": "Motivo da DeliGo",
+      "toFix": "O que corrigir",
+      "fix": "Corrigir",
+      "rejectedDocs": "Documentos recusados",
+      "resubmit": "Enviar novamente",
+      "resubmitted": "Registo enviado novamente. A DeliGo vai analisá-lo.",
+      "fixFirst": "Substitua os documentos recusados antes de enviar novamente.",
+      "timeline": {
+        "label": "Cronologia do registo",
+        "sent": "Enviado",
+        "review": "Em análise",
+        "decision": "Decisão",
+        "approved": "Aprovado",
+        "rejected": "Alterações pedidas",
+        "doneHint": "Concluído",
+        "currentHint": "A DeliGo está a verificar",
+        "todoHint": "A aguardar",
+        "badHint": "—"
+      },
+      "summary": {
+        "title": "O que enviou",
+        "company": "Empresa",
+        "nif": "NIPC / NIF",
+        "manager": "Gestor da frota",
+        "address": "Sede",
+        "tvde": "Licença de operador TVDE",
+        "bank": "Conta bancária",
+        "documents": "Documentos",
+        "documentsCount": "{sent} de {total} enviados",
+        "agreement": "Contrato",
+        "signedBy": "Assinado por {name} ({role}) a {date}",
+        "signature": "Assinatura",
+        "signedByNoRole": "Assinado por {name} em {date}"
+      }
+    },
+    "demo": {
+      "title": "Decisão da DeliGo",
+      "badge": "Demo",
+      "body": "No produto real, a DeliGo decide no painel de administração. Aqui pode fazer esse papel para ver os dois resultados.",
+      "reason": "Motivo (para uma recusa)",
+      "defaultReason": "A certidão permanente está desatualizada (mais de 3 meses). Envie uma certidão recente.",
+      "approve": "Aprovar",
+      "reject": "Recusar",
+      "approved": "Aprovado — a abrir o painel.",
+      "rejected": "Recusado — a frota vê agora o motivo da DeliGo."
+    },
+    "signupCode": {
+      "title": "Confirme o seu e-mail",
+      "body": "Enviámos um código de 6 dígitos para {email}. É válido durante 5 minutos.",
+      "spam": "Não o encontra? Veja a pasta de spam.",
+      "validFor": "Código válido durante {time}",
+      "codeExpired": "Este código expirou. Peça um novo.",
+      "wrong": "O código não está correto. Verifique o e-mail e tente novamente.",
+      "resendsLeft": "{count, plural, =0 {Não há mais códigos novos para este registo} one {Resta # código novo} other {Restam # códigos novos}}",
+      "resendLimit": "Não pode pedir outro código agora. Aguarde um minuto ou comece de novo.",
+      "resent": "Foi enviado um novo código para {email}.",
+      "restart": "Esse registo expirou ou teve demasiados códigos errados. Introduza os seus dados novamente para receber um novo código.",
+      "otherEmail": "Usar outro e-mail",
+      "created": "Conta criada. Bem-vindo ao DeliGo Fleet!"
+    }
+  },
+  "signature": {
+    "hint": "Assine aqui",
+    "clear": "Limpar"
+  },
+  "map": {
+    "unavailableTitle": "Mapa indisponível",
+    "unavailableBody": "Este navegador não consegue mostrar o mapa. Use “Encontrar no mapa” para colocar o pino no seu distrito."
+  },
+  "dashboard": {
+    "hello": "Olá, {name}",
+    "subtitle": "Como está a sua frota.",
+    "subtitleDay": "{company} · {date}",
+    "subtitlePeriod": "{company} · {from} – {to}",
+    "period": "Período",
+    "open": "Abrir",
+    "delta": {
+      "up": "Mais {percent} que no período anterior",
+      "down": "Menos {percent} que no período anterior",
+      "same": "Igual ao período anterior",
+      "vsPrevious": "vs anterior"
+    },
+    "kpi": {
+      "rides": {
+        "label": "Viagens",
+        "sub": "{average} por motorista ativo"
+      },
+      "online": {
+        "label": "Motoristas online agora",
+        "sub": "{percent} de {total, plural, one {# motorista ativo} other {# motoristas ativos}}",
+        "none": "Ainda sem motoristas ativos"
+      },
+      "availability": {
+        "label": "Taxa de disponibilidade",
+        "sub": "{free} de {online} motoristas online estão livres",
+        "none": "Nenhum motorista online agora"
+      },
+      "earnings": {
+        "label": "Ganhos da frota",
+        "sub": "Depois da comissão DeliGo"
+      },
+      "completion": {
+        "label": "Taxa de conclusão",
+        "sub": "{completed} de {total} viagens concluídas",
+        "none": "Sem viagens no período"
+      },
+      "rating": {
+        "label": "Avaliação média",
+        "sub": "{count, plural, =0 {Sem avaliações no período} one {# avaliação} other {# avaliações}}"
+      }
+    },
+    "charts": {
+      "ridesTitle": "Viagens",
+      "ridesHint": "Viagens concluídas e canceladas ao longo do tempo.",
+      "ridesTotal": "{count, plural, one {# viagem} other {# viagens}} no período",
+      "earningsTitle": "Ganhos",
+      "earningsHint": "Os ganhos da frota depois da comissão DeliGo.",
+      "earningsTotal": "{amount} no período",
+      "completed": "Concluídas",
+      "cancelled": "Canceladas",
+      "earnings": "Ganhos da frota",
+      "ridesEmpty": "Sem viagens neste período",
+      "earningsEmpty": "Sem ganhos neste período",
+      "emptyHint": "Escolha um período mais longo ou volte quando os seus motoristas estiverem na estrada."
+    },
+    "driverStatus": {
+      "title": "Estado dos motoristas",
+      "hint": "Os seus motoristas ativos neste momento.",
+      "drivers": "motoristas",
+      "free": "Online, livres",
+      "onRide": "Em viagem",
+      "offline": "Offline"
+    },
+    "composition": {
+      "title": "Composição da frota",
+      "hint": "Viaturas aprovadas por categoria.",
+      "vehicles": "viaturas",
+      "electric": "Viaturas elétricas"
+    },
+    "attention": {
+      "title": "Requer atenção",
+      "hint": "O que está à sua espera ou à espera da DeliGo.",
+      "clearTitle": "Tudo em ordem",
+      "clearHint": "Nada requer a sua atenção neste momento.",
+      "items": {
+        "SOS_OPEN": "{count, plural, one {# alerta de emergência aberto} other {# alertas de emergência abertos}}",
+        "SETTLEMENT_FAILED": "{count, plural, one {# liquidação falhou} other {# liquidações falharam}} ({amount})",
+        "DOCUMENTS_EXPIRING": "{count, plural, one {# documento expira em 30 dias ou já expirou} other {# documentos expiram em 30 dias ou já expiraram}}",
+        "DOCUMENTS_REJECTED": "{count, plural, one {# documento recusado pela DeliGo} other {# documentos recusados pela DeliGo}}",
+        "SETTLEMENT_WAITING": "{count, plural, one {# liquidação à espera de pagamento} other {# liquidações à espera de pagamento}} ({amount})",
+        "DRIVERS_UNDER_REVIEW": "{count, plural, one {# motorista à espera da análise DeliGo} other {# motoristas à espera da análise DeliGo}}",
+        "VEHICLES_PENDING": "{count, plural, one {# viatura à espera da análise DeliGo} other {# viaturas à espera da análise DeliGo}}"
+      }
+    },
+    "topDrivers": {
+      "title": "Melhores motoristas",
+      "hint": "No período selecionado.",
+      "all": "Desempenho",
+      "mostRides": "Mais viagens",
+      "bestRated": "Melhor avaliados",
+      "line": "{rides, plural, one {# viagem} other {# viagens}} · {amount}",
+      "rides": "{count, plural, one {# viagem} other {# viagens}}",
+      "reviews": "{count, plural, one {# avaliação} other {# avaliações}}",
+      "emptyRides": "Ainda sem viagens concluídas",
+      "emptyRidesHint": "Os motoristas aparecem aqui quando concluírem viagens no período.",
+      "emptyRated": "Ainda sem avaliações suficientes",
+      "emptyRatedHint": "Um motorista precisa de pelo menos 3 avaliações no período para entrar na lista."
+    },
+    "shortcuts": {
+      "title": "Atalhos",
+      "addDriver": {
+        "label": "Adicionar motorista",
+        "hint": "Crie o acesso e depois o perfil."
+      },
+      "addVehicle": {
+        "label": "Adicionar viatura",
+        "hint": "Registe uma viatura para análise DeliGo."
+      },
+      "liveMap": {
+        "label": "Mapa em tempo real",
+        "hint": "Onde estão os seus motoristas agora."
+      },
+      "documents": {
+        "label": "Documentos",
+        "hint": "Tudo o que a DeliGo verifica."
+      }
+    }
+  },
+  "drivers": {
+    "subtitle": "Os motoristas da sua frota, os documentos e se podem conduzir.",
+    "searchPlaceholder": "Nome, ID, e-mail, telefone ou matrícula",
+    "exportFile": "motoristas",
+    "empty": "Ainda não há motoristas — adicione o primeiro.",
+    "notGiven": "Ainda não indicado",
+    "notEligible": "Não pode conduzir",
+    "noVehicle": "Sem viatura",
+    "noRating": "Sem avaliações",
+    "online": "Online",
+    "offline": "Offline",
+    "onRide": "Em viagem",
+    "detailSoon": "A página completa do motorista — secções do perfil, documentos, viatura, viagens, ganhos e atividade — chega na fase P9.",
+    "columns": {
+      "driver": "Motorista",
+      "id": "ID",
+      "contact": "Contacto",
+      "verification": "Verificação",
+      "licence": "Carta de condução",
+      "tvde": "Certificado TVDE",
+      "vehicle": "Viatura",
+      "presence": "Estado agora",
+      "rides": "Viagens (feitas / canceladas)",
+      "rating": "Avaliação",
+      "account": "Conta",
+      "joined": "Entrada"
+    },
+    "filters": {
+      "view": "Estado",
+      "verification": "Verificação",
+      "account": "Conta",
+      "online": "Online",
+      "vehicle": "Viatura",
+      "expiring": "Documentos a caducar"
+    },
+    "views": {
+      "pending": "Verificação pendente",
+      "active": "Ativos",
+      "suspended": "Suspensos ou desativados",
+      "rejected": "Rejeitados"
+    },
+    "vehicleFilter": {
+      "yes": "Com viatura",
+      "no": "Sem viatura"
+    },
+    "actions": {
+      "view": "Ver motorista",
+      "documents": "Documentos"
+    },
+    "export": {
+      "email": "E-mail (mascarado)",
+      "phone": "Telefone (mascarado)",
+      "eligible": "Pode conduzir",
+      "licenceExpiry": "Validade da carta",
+      "tvdeExpiry": "Validade do certificado TVDE",
+      "completed": "Viagens concluídas",
+      "cancelled": "Viagens canceladas"
+    },
+    "new": {
+      "back": "Motoristas",
+      "subtitle": "Crie o acesso do motorista. A seguir completa o perfil e envia os documentos.",
+      "loginTitle": "Acesso do motorista",
+      "loginHint": "O motorista entra na app de motorista DeliGo com este e-mail e uma palavra-passe temporária.",
+      "firstName": "Nome",
+      "lastName": "Apelido",
+      "email": "E-mail",
+      "phone": "Telemóvel",
+      "password": "Palavra-passe temporária",
+      "emailHint": "É o acesso dele — não pode pertencer a outro motorista DeliGo.",
+      "phoneHint": "Telemóvel português, ex.: +351 912 345 678.",
+      "sendEmail": "Enviar os dados de acesso ao motorista por e-mail",
+      "sendEmailHint": "Desligado: entrega a palavra-passe temporária pessoalmente.",
+      "nextStep": "A seguir: abra a página do motorista para preencher o perfil e carregar os documentos que a DeliGo exige antes de poder conduzir.",
+      "submit": "Criar motorista",
+      "creating": "A criar…",
+      "created": "{name} foi adicionado à sua frota",
+      "doneTitle": "{name} já pode entrar",
+      "emailSent": "Enviámos os dados de acesso para {email}.",
+      "handOver": "Nada foi enviado — entregue esta palavra-passe temporária ao motorista.",
+      "onceOnly": "A palavra-passe temporária só é mostrada agora. O motorista tem de a alterar no primeiro acesso.",
+      "copy": "Copiar acesso",
+      "copied": "Dados de acesso copiados",
+      "copyFailed": "Não foi possível copiar — selecione o texto",
+      "another": "Adicionar outro motorista",
+      "completeProfile": "Completar perfil",
+      "errors": {
+        "emailTaken": "Já existe uma conta de motorista DeliGo com este e-mail.",
+        "phoneTaken": "Já existe uma conta de motorista DeliGo com este telemóvel."
+      }
+    }
+  }
+}
